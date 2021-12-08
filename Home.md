@@ -1,2 +1,2 @@
-Welcome to the k-filtering wiki!
-$$f(x)=kx$$
+__Welcome to the k-filtering wiki!
+$f(x)=kx$
